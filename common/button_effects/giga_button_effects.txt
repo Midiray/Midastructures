@@ -673,7 +673,7 @@ giga_presets_patreon_30 = {
 	allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } }
 	effect = { hidden_effect = { from = { giga_preset_patreon_30 = yes } } }
 }
-# Meolivia
+# Evelynn
 giga_presets_patreon_31 = {
 	potential = { exists = from from = { has_country_flag = giga_menu_page_presets } }
 	allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } }
@@ -791,6 +791,12 @@ giga_presets_patreon_50 = {
     potential = { exists = from from = { has_country_flag = giga_menu_page_presets_02 } }
     allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } }
     effect = { hidden_effect = { from = { giga_preset_patreon_50 = yes } } }
+}
+# Leo
+giga_presets_patreon_51 = {
+    potential = { exists = from from = { has_country_flag = giga_menu_page_presets_02 } }
+    allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } }
+    effect = { hidden_effect = { from = { giga_preset_patreon_51 = yes } } }
 }
 
 
@@ -1341,7 +1347,6 @@ giga_all_r = {
             set_global_flag = glue_capped_r
             set_global_flag = hraemc_capped_r
             set_global_flag = hyperstructural_ass_capped_r
-            set_global_flag = stellarhabitat_capped_r
             set_global_flag = kugel_capped_r
             set_global_flag = disco_moon_capped_r
             set_global_flag = terraform_gasgiant_capped_r
@@ -1419,7 +1424,6 @@ giga_all_u = {
             set_global_flag = glue_capped_u
             set_global_flag = hraemc_capped_u
             set_global_flag = hyperstructural_ass_capped_u
-            set_global_flag = stellarhabitat_capped_u
             set_global_flag = kugel_capped_u
             set_global_flag = disco_moon_capped_u
             set_global_flag = terraform_gasgiant_capped_u
@@ -1498,7 +1502,6 @@ giga_all_3 = {
             set_global_flag = glue_capped_3
             set_global_flag = hraemc_capped_3
             set_global_flag = hyperstructural_ass_capped_3
-            set_global_flag = stellarhabitat_capped_3
             set_global_flag = kugel_capped_3
             set_global_flag = disco_moon_capped_3
             set_global_flag = terraform_gasgiant_capped_3
@@ -1578,7 +1581,6 @@ giga_all_2 = {
             set_global_flag = glue_capped_2
             set_global_flag = hraemc_capped_2
             set_global_flag = hyperstructural_ass_capped_2
-            set_global_flag = stellarhabitat_capped_2
             set_global_flag = kugel_capped_2
             set_global_flag = disco_moon_capped_2
             set_global_flag = terraform_gasgiant_capped_2
@@ -1660,7 +1662,6 @@ giga_all_1 = {
 			set_global_flag = big_salvationcraft_capped_1
 			set_global_flag = salvationcraft_capped_1
             set_global_flag = hyperstructural_ass_capped_1
-            set_global_flag = stellarhabitat_capped_1
             set_global_flag = kugel_capped_1
             set_global_flag = disco_moon_capped_1
             set_global_flag = terraform_gasgiant_capped_1
@@ -3892,20 +3893,6 @@ giga_compound_decrease_stop = { #shows up if blokkats disabled
 #######################################################################################################################
 # DISABLED STUFF
 #######################################################################################################################
-# DISABLED INTERSTELLAR HABITAT
-giga_stellarhabitat_disabled = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } has_global_flag = stellarhabitat_disabled }																							allow = { always = yes }																																													effect = { custom_tooltip = "giga_menu_enabled" remove_global_flag = stellarhabitat_disabled } }
-giga_stellarhabitat_1 = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } NOT = { has_global_flag = stellarhabitat_disabled } has_global_flag = stellarhabitat_capped_1 }												allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } }																						effect = { custom_tooltip = "giga_menu_1" } }
-giga_stellarhabitat_2 = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } NOT = { has_global_flag = stellarhabitat_disabled } has_global_flag = stellarhabitat_capped_2 }												allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } }																						effect = { custom_tooltip = "giga_menu_2" } }
-giga_stellarhabitat_3 = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } NOT = { has_global_flag = stellarhabitat_disabled } has_global_flag = stellarhabitat_capped_3 }												allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } }																						effect = { custom_tooltip = "giga_menu_3" } }
-giga_stellarhabitat_r = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } NOT = { has_global_flag = stellarhabitat_disabled } has_global_flag = stellarhabitat_capped_r }												allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } }																						effect = { custom_tooltip = "giga_menu_r" } }
-giga_stellarhabitat_u = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } NOT = { has_global_flag = stellarhabitat_disabled } has_global_flag = stellarhabitat_capped_u }												allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } }																						effect = { custom_tooltip = "giga_menu_u" } }
-
-giga_stellarhabitat_enabled = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } NOT = { has_global_flag = stellarhabitat_disabled } }																					allow = { always = yes }																																													effect = { custom_tooltip = "giga_menu_disabled" set_global_flag = stellarhabitat_disabled } }
-giga_stellarhabitat_1_disabled = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } OR = { has_global_flag = stellarhabitat_disabled NOT = { has_global_flag = stellarhabitat_capped_1 } } }							allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = stellarhabitat_disabled } } }			effect = { remove_flags_stellarhabitat = yes set_global_flag = stellarhabitat_capped_1 } }
-giga_stellarhabitat_2_disabled = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } OR = { has_global_flag = stellarhabitat_disabled NOT = { has_global_flag = stellarhabitat_capped_2 } } }							allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = stellarhabitat_disabled } } }			effect = { remove_flags_stellarhabitat = yes set_global_flag = stellarhabitat_capped_2 } }
-giga_stellarhabitat_3_disabled = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } OR = { has_global_flag = stellarhabitat_disabled NOT = { has_global_flag = stellarhabitat_capped_3 } } }							allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = stellarhabitat_disabled } } }			effect = { remove_flags_stellarhabitat = yes set_global_flag = stellarhabitat_capped_3 } }
-giga_stellarhabitat_r_disabled = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } OR = { has_global_flag = stellarhabitat_disabled NOT = { has_global_flag = stellarhabitat_capped_r } } }							allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = stellarhabitat_disabled } } }			effect = { remove_flags_stellarhabitat = yes set_global_flag = stellarhabitat_capped_r } }
-giga_stellarhabitat_u_disabled = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } OR = { has_global_flag = stellarhabitat_disabled NOT = { has_global_flag = stellarhabitat_capped_u } } }							allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = stellarhabitat_disabled } } }			effect = { remove_flags_stellarhabitat = yes set_global_flag = stellarhabitat_capped_u } }
 
 giga_orbital_arcologies_disabled = { potential = { exists = from from = { has_country_flag = giga_menu_page_02 } has_global_flag = orbital_arcologies_disabled }																					allow = { always = yes }																																													effect = { custom_tooltip = "giga_menu_enabled" remove_global_flag = orbital_arcologies_disabled } }
 giga_orbital_arcologies_1 = { potential = { exists = from from = { has_country_flag = giga_menu_page_02 } NOT = { has_global_flag = orbital_arcologies_disabled } has_global_flag = orbital_arcologies_capped_1 }									allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } }																						effect = { custom_tooltip = "giga_menu_1" } }
@@ -3955,26 +3942,6 @@ giga_elysium_enabled = {
 giga_galactic_fed_disabled = { 	potential = { exists = from	from = { has_country_flag = giga_menu_page_03 } OR = { 	has_global_flag = giga_galactic_fed_disabled 	has_global_flag = quasistellar_disabled } NOT = { has_global_flag = giga_galactic_fed_always } } 			allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } } effect = { 	remove_flags_galactic_fed = yes 	set_global_flag = giga_galactic_fed_always 	custom_tooltip = "giga_galactic_fed_disabled" } }
 giga_galactic_fed_a = {		   	potential = { exists = from	from = { has_country_flag = giga_menu_page_03 } 			has_global_flag = giga_galactic_fed_always	NOT = { has_global_flag = giga_galactic_fed_shuffle } } 																allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } } effect = {	remove_flags_galactic_fed = yes	set_global_flag = giga_galactic_fed_shuffle	custom_tooltip = "giga_galactic_fed_active"} }
 giga_galactic_fed_s = { 	   	potential = { exists = from	from = { has_country_flag = giga_menu_page_03 } 			has_global_flag = giga_galactic_fed_shuffle } 																																allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } } effect = { 	remove_flags_galactic_fed = yes 	set_global_flag = giga_galactic_fed_disabled 	custom_tooltip = "giga_galactic_fed_shuffle" } }
-
-# giga_habitat_unlimited = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 has_global_flag = giga_habitats_unlimited } } allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = giga_habitats_disabled } } } effect = { custom_tooltip = "giga_menu_u" remove_flags_habitats = yes set_global_flag = giga_habitats_pop set_global_flag = giga_habitats_pop_25 } }
-# giga_habitat_pop = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 has_global_flag = giga_habitats_pop } } allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = giga_habitats_disabled } } } effect = { custom_tooltip = "giga_habitats_pops" remove_flags_habitats = yes set_global_flag = giga_habitats_system set_global_flag = giga_habitats_system_3 } }
-# giga_habitat_system = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 has_global_flag = giga_habitats_system } } allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = giga_habitats_disabled } } } effect = { custom_tooltip = "giga_habitats_system" remove_flags_habitats = yes set_global_flag = giga_habitats_unlimited } }
-
-# giga_habitat_system_3_enable = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 has_global_flag = giga_habitats_system NOT = { has_global_flag = giga_habitats_system_3 } } } allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = giga_habitats_disabled } } } effect = { remove_flags_habitats = yes set_global_flag = giga_habitats_system set_global_flag = giga_habitats_system_3 } }
-# giga_habitat_system_10_enable = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 has_global_flag = giga_habitats_system NOT = { has_global_flag = giga_habitats_system_10 } } } allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = giga_habitats_disabled } } } effect = { remove_flags_habitats = yes set_global_flag = giga_habitats_system set_global_flag = giga_habitats_system_10 } }
-# giga_habitat_system_25_enable = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 has_global_flag = giga_habitats_system NOT = { has_global_flag = giga_habitats_system_25 } } } allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = giga_habitats_disabled } } } effect = { remove_flags_habitats = yes set_global_flag = giga_habitats_system set_global_flag = giga_habitats_system_25 } }
-
-# giga_habitat_system_3_disable = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } has_global_flag = giga_habitats_system has_global_flag = giga_habitats_system_3 }													allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = giga_habitats_disabled } } }				effect = { custom_tooltip = "giga_habitats_system_3" } }
-# giga_habitat_system_10_disable = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } has_global_flag = giga_habitats_system has_global_flag = giga_habitats_system_10 }												allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = giga_habitats_disabled } } }				effect = { custom_tooltip = "giga_habitats_system_10" } }
-# giga_habitat_system_25_disable = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } has_global_flag = giga_habitats_system has_global_flag = giga_habitats_system_25 }												allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = giga_habitats_disabled } } }				effect = { custom_tooltip = "giga_habitats_system_25" } }
-
-# giga_habitat_pop_25_enable = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 has_global_flag = giga_habitats_pop NOT = { has_global_flag = giga_habitats_pop_25 } } } allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = giga_habitats_disabled } } } effect = { remove_flags_habitats = yes set_global_flag = giga_habitats_pop set_global_flag = giga_habitats_pop_25 } }
-# giga_habitat_pop_50_enable = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 has_global_flag = giga_habitats_pop NOT = { has_global_flag = giga_habitats_pop_50 } } } allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = giga_habitats_disabled } } } effect = { remove_flags_habitats = yes set_global_flag = giga_habitats_pop set_global_flag = giga_habitats_pop_50 } }
-# giga_habitat_pop_100_enable = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 has_global_flag = giga_habitats_pop NOT = { has_global_flag = giga_habitats_pop_100 } } } allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = giga_habitats_disabled } } } effect = { remove_flags_habitats = yes set_global_flag = giga_habitats_pop set_global_flag = giga_habitats_pop_100 } }
-
-# giga_habitat_pop_25_disable = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } has_global_flag = giga_habitats_pop has_global_flag = giga_habitats_pop_25 }															allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = giga_habitats_disabled } } }				effect = { custom_tooltip = "giga_habitats_pop_25" } }
-# giga_habitat_pop_50_disable = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } has_global_flag = giga_habitats_pop has_global_flag = giga_habitats_pop_50 }															allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = giga_habitats_disabled } } }				effect = { custom_tooltip = "giga_habitats_pop_50" } }
-# giga_habitat_pop_100_disable = { potential = { exists = from from = { has_country_flag = giga_menu_page_01 } has_global_flag = giga_habitats_pop has_global_flag = giga_habitats_pop_100 }														allow = { custom_tooltip = { fail_text = "must_not_have_started_game" NOT = { has_global_flag = giga_game_started } } hidden_trigger = { NOT = { has_global_flag = giga_habitats_disabled } } }				effect = { custom_tooltip = "giga_habitats_pop_100" } }
 
 
 #######################################################################################################################
@@ -4561,6 +4528,9 @@ inline_script = {
         set_global_flag = warmoon_capped_u
         remove_flags_warplanet = yes
         set_global_flag = warplanet_capped_u
+        # systemcraft needs
+        remove_global_flag = giga_celestial_printing_moon_disabled
+        remove_global_flag = giga_celestial_printing_planet_disabled
     "
     OTHER_DISABLE_EFFECTS = ""
 }
@@ -4734,7 +4704,7 @@ planet_bulking_x_disabled = {
 	}
 }
 
-celestial_printing_x = { #now shows war moon printing as disabled if warmoons are disabled
+celestial_printing_moon_x = { #now shows war moon printing as disabled if warmoons are disabled
 	potential = {
 		exists = from
 		from = {
@@ -4747,11 +4717,11 @@ celestial_printing_x = { #now shows war moon printing as disabled if warmoons ar
 		hidden_trigger = { NOT = { has_global_flag = giga_game_started } }
 	}
 	effect = {
-		custom_tooltip = "giga_celestial_printing_disabled"
+		custom_tooltip = "giga_celestial_printing_moon_disabled"
 		hidden_effect = { remove_global_flag = giga_celestial_printing_moon_disabled remove_global_flag = warmoon_disabled }
 	}
 }
-celestial_printing_x_disabled = {
+celestial_printing_moon_x_disabled = {
 	potential = {
 		exists = from
 		from = {
@@ -4764,8 +4734,19 @@ celestial_printing_x_disabled = {
 		hidden_trigger = { NOT = { has_global_flag = giga_game_started } }
 	}
 	effect = {
-		custom_tooltip = "giga_celestial_printing_enabled"
-		hidden_effect = { set_global_flag = giga_celestial_printing_moon_disabled }
+		custom_tooltip = "giga_celestial_printing_moon_enabled"
+		hidden_effect = {
+			set_global_flag = giga_celestial_printing_moon_disabled
+			set_global_flag = systemcraft_disabled # systemcraft needs
+			if = { #Planet Printer tech requires Moon Printer tech
+				limit = {
+					NOT = {
+						has_global_flag = giga_celestial_printing_planet_disabled
+					}
+				}
+				set_global_flag = giga_celestial_printing_planet_disabled
+			}
+		}
 	}
 }
 
@@ -4783,7 +4764,16 @@ celestial_printing_planet_x = {#Shows planetcraft printing as disabled if planet
 	}
 	effect = {
 		custom_tooltip = "giga_celestial_printing_planet_disabled"
-		hidden_effect = { remove_global_flag = giga_celestial_printing_planet_disabled remove_global_flag = warplanet_disabled }
+		hidden_effect = {
+			remove_global_flag = giga_celestial_printing_planet_disabled
+			remove_global_flag = warplanet_disabled
+			if = { #Planet Printer tech requires Moon Printer tech
+				limit = {
+					has_global_flag = giga_celestial_printing_moon_disabled
+				}
+				remove_global_flag = giga_celestial_printing_moon_disabled
+			}
+		}
 	}
 }
 celestial_printing_planet_x_disabled = {
@@ -4800,7 +4790,10 @@ celestial_printing_planet_x_disabled = {
 	}
 	effect = {
 		custom_tooltip = "giga_celestial_printing_planet_enabled"
-		hidden_effect = { set_global_flag = giga_celestial_printing_planet_disabled }
+		hidden_effect = {
+			set_global_flag = giga_celestial_printing_planet_disabled
+			set_global_flag = systemcraft_disabled # systemcraft needs
+		}
 	}
 }
 

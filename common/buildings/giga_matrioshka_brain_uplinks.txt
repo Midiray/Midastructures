@@ -86,8 +86,9 @@ building_giga_matrioshka_brain_uplink = {
 		text = building_giga_matrioshka_brain_uplink_effect_machine_servitor
 	}
 
-	prerequisites = {
-		giga_tech_matrioshka_brain_1
+	potential = {
+		exists = owner
+		owner = { giga_has_mbrain_uplink_tech = yes }
 	}
 
 	upgrades = {
@@ -120,7 +121,9 @@ building_giga_matrioshka_brain_uplink = {
 @production_mult = 0.5
 @upkeep_mult = 0.25
 
-@research_upkeep = 1
+@basic_upkeep = 0.5
+@research_upkeep = 0.225
+@rare_upkeep = 0.15
 
 ###################################################################################################################################
 
@@ -146,17 +149,13 @@ building_giga_matrioshka_brain_uplink_research = {
 
 	triggered_planet_modifier = {
 		planet_researchers_produces_mult = @production_mult
-		mult = 0.6
-	}
-
-	triggered_planet_modifier = {
 		planet_researchers_upkeep_mult = @upkeep_mult
+		planet_researchers_energy_upkeep_add = @basic_upkeep
+		planet_researchers_exotic_gases_upkeep_add = @rare_upkeep
 	}
 
-	triggered_planet_modifier = {
-		planet_researchers_energy_upkeep_add = 2
-		planet_researchers_exotic_gases_upkeep_add = 0.1
-	}
+	# claimed by hqm
+	inline_script = buildings/matrioshka_uplinks/mod_hooks/building_giga_matrioshka_brain_uplink_research
 }
 
 ###################################################################################################################################
@@ -189,9 +188,12 @@ building_giga_matrioshka_brain_uplink_unity = {
 	triggered_planet_modifier = {
 		planet_bureaucrats_produces_mult = @production_mult
 		planet_bureaucrats_upkeep_mult = @upkeep_mult
-		planet_bureaucrats_energy_upkeep_add = 1
+		planet_bureaucrats_energy_upkeep_add = @basic_upkeep
 		planet_bureaucrats_society_research_upkeep_add = @research_upkeep
 	}
+
+	# claimed by hqm
+	inline_script = buildings/matrioshka_uplinks/mod_hooks/building_giga_matrioshka_brain_uplink_unity
 }
 
 ###################################################################################################################################
@@ -226,6 +228,9 @@ building_giga_matrioshka_brain_uplink_sanctuary = {
 	triggered_planet_modifier = { 
 		planet_bio_trophies_energy_upkeep_add = 3
 	}
+
+	# claimed by hqm
+	inline_script = buildings/matrioshka_uplinks/mod_hooks/building_giga_matrioshka_brain_uplink_sanctuary
 }
 
 ###################################################################################################################################
@@ -330,6 +335,9 @@ building_giga_matrioshka_brain_uplink_entertainment = {
 		job_giga_gamer_fe_game_master_add = 500
 		job_giga_gamer_fe_npc_add = 2000
 	}
+
+	# claimed by hqm
+	inline_script = buildings/matrioshka_uplinks/mod_hooks/building_giga_matrioshka_brain_uplink_entertainment
 }
 
 ###################################################################################################################################
@@ -355,8 +363,13 @@ building_giga_matrioshka_brain_uplink_training = {
 	}
 
     planet_modifier = {
-        giga_soldier_jobs_bonus_workforce_mult = 0.4
+        giga_soldier_jobs_bonus_workforce_mult = 0.5
     }
+
+	triggered_planet_modifier = {
+		planet_soldiers_alloys_upkeep_add = @rare_upkeep
+		planet_soldiers_volatile_motes_upkeep_add = @rare_upkeep
+	}
 
 	######################################################
 	# normal empires
@@ -388,9 +401,12 @@ building_giga_matrioshka_brain_uplink_training = {
 	# both
 
 	inline_script = {
-		script = planet/soldiers/giga_soldier_job_swap
-		jobs = 400
+		script = jobs/soldiers_add
+		AMOUNT = 400
 	}
+
+	# claimed by hqm
+	inline_script = buildings/matrioshka_uplinks/mod_hooks/building_giga_matrioshka_brain_uplink_training
 }
 
 ###################################################################################################################################
@@ -415,6 +431,9 @@ building_giga_matrioshka_brain_uplink_diplomacy = {
 		script = planet/virtual/giga_diplomat_job_swap
 		jobs = 800
 	}
+
+	# claimed by hqm
+	inline_script = buildings/matrioshka_uplinks/mod_hooks/building_giga_matrioshka_brain_uplink_diplomacy
 }
 
 ###################################################################################################################################
@@ -459,6 +478,9 @@ building_giga_matrioshka_brain_uplink_hell = {
         }
         text = job_giga_virtual_hell_inmate_effect_desc_twisted
     }
+
+	# claimed by hqm
+	inline_script = buildings/matrioshka_uplinks/mod_hooks/building_giga_matrioshka_brain_uplink_hell
 }
 
 ###################################################################################################################################
@@ -480,7 +502,7 @@ building_giga_matrioshka_brain_uplink_livestock = {
 	}
 
     planet_modifier = {
-        livestock_jobs_bonus_workforce_mult = 0.4
+        livestock_jobs_bonus_workforce_mult = 0.5
     }
     triggered_planet_modifier = {
         planet_jobs_energy_upkeep_mult = -0.05
@@ -497,6 +519,9 @@ building_giga_matrioshka_brain_uplink_livestock = {
     triggered_desc = {
         text = building_giga_matrioshka_brain_uplink_livestock_effect
     }
+
+	# claimed by hqm
+	inline_script = buildings/matrioshka_uplinks/mod_hooks/building_giga_matrioshka_brain_uplink_livestock
 }
 
 ###################################################################################################################################
@@ -518,7 +543,7 @@ building_giga_matrioshka_brain_uplink_amalgamation = {
 	}
 
 	planet_modifier = {
-        pop_organic_battery_bonus_workforce_mult = 0.4
+        pop_organic_battery_bonus_workforce_mult = 0.5
     }
     triggered_planet_modifier = {
         planet_jobs_energy_upkeep_mult = -0.05
@@ -535,6 +560,9 @@ building_giga_matrioshka_brain_uplink_amalgamation = {
     triggered_desc = {
         text = building_giga_matrioshka_brain_uplink_amalgamation_effect
     }
+
+	# claimed by hqm
+	inline_script = buildings/matrioshka_uplinks/mod_hooks/building_giga_matrioshka_brain_uplink_amalgamation
 }
 
 ###################################################################################################################################
@@ -566,9 +594,12 @@ building_giga_matrioshka_brain_uplink_foundry = {
 	}
 
 	triggered_planet_modifier = {
-		planet_metallurgists_energy_upkeep_add = 2
+		planet_metallurgists_energy_upkeep_add = @basic_upkeep
 		planet_metallurgists_engineering_research_upkeep_add = @research_upkeep
 	}
+
+	# claimed by hqm
+	inline_script = buildings/matrioshka_uplinks/mod_hooks/building_giga_matrioshka_brain_uplink_foundry
 }
 
 ###################################################################################################################################
@@ -600,9 +631,12 @@ building_giga_matrioshka_brain_uplink_factory = {
 	}
 
 	triggered_planet_modifier = {
-		planet_artisans_energy_upkeep_add = 1
-		planet_artisans_society_research_upkeep_add = @research_upkeep
+		planet_artisans_energy_upkeep_add = @basic_upkeep
+		planet_artisans_physics_research_upkeep_add = @research_upkeep
 	}
+
+	# claimed by hqm
+	inline_script = buildings/matrioshka_uplinks/mod_hooks/building_giga_matrioshka_brain_uplink_factory
 }
 
 ###################################################################################################################################
@@ -648,13 +682,13 @@ building_giga_matrioshka_brain_uplink_refinery = {
 	}
 
 	triggered_planet_modifier = {
-		planet_chemists_energy_upkeep_add = 2
+		planet_chemists_energy_upkeep_add = @basic_upkeep
 		planet_chemists_physics_research_upkeep_add = @research_upkeep
 
-		planet_refiners_energy_upkeep_add = 2
+		planet_refiners_energy_upkeep_add = @basic_upkeep
 		planet_refiners_society_research_upkeep_add = @research_upkeep
 
-		planet_translucers_energy_upkeep_add = 2
+		planet_translucers_energy_upkeep_add = @basic_upkeep
 		planet_translucers_engineering_research_upkeep_add = @research_upkeep
 	}
 
@@ -665,7 +699,7 @@ building_giga_matrioshka_brain_uplink_refinery = {
 
         produces_mult = @production_mult
         upkeep_mult = @[ upkeep_mult * 0.5 ]
-        energy_upkeep_add = 1
+        energy_upkeep_add = @[ basic_upkeep * 0.5 ]
         research_upkeep_add = @[ research_upkeep * 0.5 ]
     }
     inline_script = {
@@ -674,13 +708,16 @@ building_giga_matrioshka_brain_uplink_refinery = {
 
         produces_mult = @production_mult
         upkeep_mult = @[ upkeep_mult * 0.5 ]
-        energy_upkeep_add = 1
+        energy_upkeep_add = @[ basic_upkeep * 0.5 ]
         research_upkeep_add = @[ research_upkeep * 0.5 ]
     }
 
     triggered_desc = {
         text = building_giga_matrioshka_brain_uplink_refinery_effect
     }
+
+	# claimed by hqm
+	inline_script = buildings/matrioshka_uplinks/mod_hooks/building_giga_matrioshka_brain_uplink_refinery
 }
 
 ###################################################################################################################################
@@ -702,12 +739,15 @@ building_giga_matrioshka_brain_uplink_anti_deviancy = {
 	}
 
 	planet_modifier = {
-        enforcer_jobs_bonus_workforce_mult = 0.4
+        enforcer_jobs_bonus_workforce_mult = 0.5
 	}
     triggered_planet_modifier = {
         planet_jobs_produces_mult = 0.1
         job_patrol_drone_add = 800
     }
+
+	# claimed by hqm
+	inline_script = buildings/matrioshka_uplinks/mod_hooks/building_giga_matrioshka_brain_uplink_anti_deviancy
 }
 
 ###################################################################################################################################
@@ -738,8 +778,8 @@ building_giga_matrioshka_brain_uplink_robot = {
 		robotic_worker_pop_bonus_workforce_mult = 0.1
 		robotic_specialist_pop_bonus_workforce_mult = 0.05
 
-		pop_category_workers_robotic_energy_upkeep_add = 0.5
-		pop_category_specialists_robotic_energy_upkeep_add = 1
+		pop_category_workers_robotic_energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+		pop_category_specialists_robotic_energy_upkeep_add = @basic_upkeep
 
 		pop_robot_worker_happiness = -0.2
 		pop_robot_specialist_happiness = -0.1
@@ -756,7 +796,7 @@ building_giga_matrioshka_brain_uplink_robot = {
 		}
 
         robotic_slave_pop_bonus_workforce_mult = 0.2
-		pop_category_slave_robotic_energy_upkeep_add = 0.5
+		pop_category_slave_robotic_energy_upkeep_add = @[ basic_upkeep * 0.5 ]
 		pop_robot_slave_happiness = -0.1
 
 	}
@@ -771,11 +811,11 @@ building_giga_matrioshka_brain_uplink_robot = {
 			}
 		}
 
-		robotic_worker_pop_bonus_workforce_mult = 0.2
+		robotic_worker_pop_bonus_workforce_mult = 0.1
 		robotic_specialist_pop_bonus_workforce_mult = 0.05
 
-		pop_category_workers_robotic_energy_upkeep_add = 0.5
-		pop_category_specialists_robotic_energy_upkeep_add = 1
+		pop_category_workers_robotic_energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+		pop_category_specialists_robotic_energy_upkeep_add = @basic_upkeep
 
 		pop_robot_worker_happiness = -0.2
 		pop_robot_specialist_happiness = -0.1
@@ -802,14 +842,14 @@ building_giga_matrioshka_brain_uplink_robot = {
 			}
 		}
 
-		robotic_worker_pop_bonus_workforce_mult = 0.3
-		robotic_specialist_pop_bonus_workforce_mult = 0.05
+		robotic_worker_pop_bonus_workforce_mult = 0.2
+		robotic_specialist_pop_bonus_workforce_mult = 0.1
 
-		pop_category_workers_robotic_energy_upkeep_add = 0.5
-		pop_category_specialists_robotic_energy_upkeep_add = 1
+		pop_category_workers_robotic_energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+		pop_category_specialists_robotic_energy_upkeep_add = @basic_upkeep
 
-		pop_robot_worker_happiness = -0.3
-		pop_robot_specialist_happiness = -0.2
+		pop_robot_worker_happiness = -0.4
+		pop_robot_specialist_happiness = -0.3
 	}
 	triggered_desc = {
 		trigger = {
@@ -831,9 +871,12 @@ building_giga_matrioshka_brain_uplink_robot = {
 			owner = { is_gestalt = yes }
 		}
 
-		robotic_worker_pop_bonus_workforce_mult = 0.25
-		pop_category_workers_robotic_energy_upkeep_add = 1
+		robotic_worker_pop_bonus_workforce_mult = 0.2
+		pop_category_workers_robotic_energy_upkeep_add = @basic_upkeep
 	}
+
+	# claimed by hqm
+	inline_script = buildings/matrioshka_uplinks/mod_hooks/building_giga_matrioshka_brain_uplink_robot
 }
 
 ###################################################################################################################################
@@ -869,4 +912,7 @@ building_giga_matrioshka_brain_uplink_virtual = {
 	triggered_desc = {
 		text = building_giga_matrioshka_brain_uplink_virtual_effect
 	}
+
+	# claimed by hqm
+	inline_script = buildings/matrioshka_uplinks/mod_hooks/building_giga_matrioshka_brain_uplink_virtual
 }

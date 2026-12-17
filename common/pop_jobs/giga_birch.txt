@@ -536,20 +536,8 @@ giga_birch_origin_trader = {
 	resources = {
 		category = planet_jobs
 		upkeep = {
-			trigger = {
-				event_target:giga_birch_expedition_2_country_@planet = {
-					is_lithoid_empire = no
-				}
-			}
-			food = 2
-		}
-		upkeep = {
-			trigger = {
-				event_target:giga_birch_expedition_2_country_@planet = {
-					is_lithoid_empire = yes
-				}
-			}
-			minerals = 2
+			food = 1
+			minerals = 1
 		}
 		produces = {
 			trade = 10
@@ -723,7 +711,7 @@ giga_birch_orykta_manager_drone = {
 	possible_precalc = can_fill_drone_job
 
 	planet_modifier = {
-		giga_birch_orykta_jobs_bonus_workforce_mult = @insula_manager_general_bonus
+		giga_birch_orykta_jobs_bonus_workforce_mult_fake = @insula_manager_general_bonus
 	}
 
 	inline_script = jobs/birch/giga_birch_orykta_manager_effect_swaps
@@ -886,7 +874,7 @@ giga_birch_ktisma_manager_drone = {
 	possible_precalc = can_fill_drone_job
 
 	planet_modifier = {
-		giga_birch_ktisma_jobs_bonus_workforce_mult = @insula_manager_general_bonus
+		giga_birch_ktisma_jobs_bonus_workforce_mult_fake = @insula_manager_general_bonus
 	}
 
 	inline_script = jobs/birch/giga_birch_ktisma_manager_effect_swaps
@@ -1041,7 +1029,7 @@ giga_birch_physma_manager_drone = {
 	possible_precalc = can_fill_drone_job
 
 	planet_modifier = {
-		giga_birch_physma_jobs_bonus_workforce_mult = @insula_manager_general_bonus
+		giga_birch_physma_jobs_bonus_workforce_mult_fake = @insula_manager_general_bonus
 	}
 
 	inline_script = jobs/birch/giga_birch_physma_manager_effect_swaps
@@ -1198,20 +1186,8 @@ giga_birch_origin_trader_drone = {
 			trade = 10
 		}
 		upkeep = {
-			trigger = {
-				event_target:giga_birch_expedition_2_country_@planet = {
-					is_lithoid_empire = no
-				}
-			}
-			food = 2
-		}
-		upkeep = {
-			trigger = {
-				event_target:giga_birch_expedition_2_country_@planet = {
-					is_lithoid_empire = yes
-				}
-			}
-			minerals = 2
+			food = 1
+			minerals = 1
 		}
 	}
 

@@ -332,13 +332,13 @@ maginot_world_0 = {
 		## Do we lean towards this from federation/ethic/civic?
 		modifier = { factor = 2		from = { has_federation = yes federation = { has_federation_type = hegemony_federation } } }
 		modifier = { factor = 3		from = { has_federation = yes federation = { has_federation_type = military_federation } } }
-		modifier = { factor = 3		from = { has_ethic = ethic_fanatic_militarist } }
+		modifier = { factor = 3		from = { is_fanatic_militarist = yes } }
 		modifier = { factor = 0.5	from = { has_ethic = ethic_militarist } }
-		modifier = { factor = 2		from = { has_ethic = ethic_fanatic_xenophobe } }
+		modifier = { factor = 2		from = { is_fanatic_xenophobe = yes } }
 		modifier = { factor = 1.5	from = { has_ethic = ethic_xenophobe } }
-		modifier = { factor = 0.1	from = { has_ethic = ethic_fanatic_xenophile } }
+		modifier = { factor = 0.1	from = { is_fanatic_xenophile = yes } }
 		modifier = { factor = 0.5	from = { has_ethic = ethic_xenophile } }
-		modifier = { factor = 5	    from = { has_ethic = ethic_fanatic_pacifist } }
+		modifier = { factor = 5	    from = { is_fanatic_pacifist = yes } }
 		modifier = { factor = 1.5   from = { has_ethic = ethic_pacifist } }
 		modifier = { factor = 1.5	from = { has_civic = civic_citizen_service } }
 		modifier = { factor = 10	from = { has_civic = civic_inwards_perfection } }
@@ -500,17 +500,6 @@ maginot_world_2 = {
 			set_country_flag = has_built_or_repaired_gigastructure	# Allows Gigastructural Constructs
 			change_variable = { which = maginot_world value = 1 }
 			save_event_target_as = maginot_world_owner
-			# if = {
-			# 	limit = {
-			# 		NOR = {
-			# 			has_global_flag = giga_achievements_disabled
-			# 			has_country_flag = giga_achievement_77
-			# 		}
-			# 	}
-			# 	set_country_flag = giga_achievement_77 # CHANGE THIS it triggers PCC achievement right now
-			# 	set_timed_country_flag = { flag = giga_achievement_77_notification days = 30 }
-			# 	giga_achievement_sound = yes
-			# }
 		}
 		fromfrom.planet = {
 			# change the planet class depending on what is being converted
@@ -656,17 +645,6 @@ maginot_world_ringworld_2 = {
 			set_country_flag = has_built_or_repaired_gigastructure	# Allows Gigastructural Constructs
 			change_variable = { which = maginot_world value = 1 }
 			save_event_target_as = maginot_world_owner
-			# if = {
-			# 	limit = {
-			# 		NOR = {
-			# 			has_global_flag = giga_achievements_disabled
-			# 			has_country_flag = giga_achievement_77
-			# 		}
-			# 	}
-			# 	set_country_flag = giga_achievement_77 # CHANGE THIS it triggers PCC achievement right now
-			# 	set_timed_country_flag = { flag = giga_achievement_77_notification days = 30 }
-			# 	giga_achievement_sound = yes
-			# }
 		}
 		fromfrom.planet = {
 			# change the planet class to ringworld

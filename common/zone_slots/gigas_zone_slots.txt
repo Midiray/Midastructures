@@ -103,6 +103,7 @@ slot_district_alderson_ecu_01 = {
 		zone_alderson_cg
 		zone_alderson_factory
 		zone_alderson_fortress
+		zone_alderson_supertensile
 	}
 
 	unlock = {
@@ -116,6 +117,7 @@ slot_district_alderson_ecu_02 = {
 		zone_alderson_cg
 		zone_alderson_factory
 		zone_alderson_fortress
+		zone_alderson_supertensile
 	}
 
 	unlock = {
@@ -129,6 +131,7 @@ slot_district_alderson_ecu_03 = {
 		zone_alderson_cg
 		zone_alderson_factory
 		zone_alderson_fortress
+		zone_alderson_supertensile
 	}
 
 	unlock = {
@@ -142,6 +145,7 @@ slot_district_alderson_ecu_04 = {
 		zone_alderson_cg
 		zone_alderson_factory
 		zone_alderson_fortress
+		zone_alderson_supertensile
 	}
 
 	unlock = {
@@ -347,4 +351,58 @@ slot_gigas_gas_giant_science_wilderness = {
     included_zone_sets = {
         urban
     }
+}
+
+slot_giga_pcc_dorm_1 = {
+	included_zone_sets = {
+		giga_pcc
+	}
+}
+
+slot_giga_pcc_dorm_2 = {
+	included_zone_sets = {
+		giga_pcc
+	}
+}
+
+
+slot_giga_pcc_main_1 = {
+	included_zone_sets = {
+		giga_pcc_processor
+	}
+
+	potential = {
+		always = yes
+	}
+
+	unlock = {
+		always = yes
+	}
+}
+
+slot_giga_pcc_main_2 = {
+	included_zone_sets = {
+		giga_pcc_memory
+	}
+
+	unlock = {
+		always = yes
+	}
+
+	potential = {
+		always = yes
+	}
+}
+slot_giga_pcc_main_3 = {
+	included_zone_sets = {
+		giga_pcc_storage
+	}
+
+	unlock = {
+		always = yes
+	}
+
+	potential = {
+		always = yes
+	}
 }

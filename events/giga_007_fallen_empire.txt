@@ -110,7 +110,7 @@ country_event = {
 			limit = {
 				any_country = {
 					is_country_type = fallen_empire
-					has_ethic = ethic_fanatic_materialist
+					is_fanatic_materialist = yes
 				}
 				NOR = {
 					has_global_flag = meopa_spawned_as_fe # don't spawn a second Gatzo FE
@@ -129,7 +129,7 @@ country_event = {
 					random_country = {
 						limit = {
 							is_country_type = fallen_empire
-							has_ethic = ethic_fanatic_materialist
+							is_fanatic_materialist = yes
 						}
 						save_global_event_target_as = giga_meopa_fe
 					}
@@ -153,8 +153,8 @@ country_event = {
 				any_country = {
 					is_country_type = fallen_empire
 					OR = {
-						has_ethic = ethic_fanatic_xenophile
-						has_ethic = ethic_fanatic_xenophobe
+						is_fanatic_xenophile = yes
+						is_fanatic_xenophobe = yes
 					}
 				}
 				NOR = {
@@ -173,8 +173,8 @@ country_event = {
 						limit = {
 							is_country_type = fallen_empire
 							OR = {
-								has_ethic = ethic_fanatic_xenophile
-								has_ethic = ethic_fanatic_xenophobe
+								is_fanatic_xenophile = yes
+								is_fanatic_xenophobe = yes
 							}
 						}
 						save_global_event_target_as = giga_meopa_fe
@@ -188,17 +188,17 @@ country_event = {
 			limit = { has_global_flag = meopa_spawned_as_fe }
 			event_target:giga_meopa_fe = {
 				if = { # Good Gatzo :)
-					limit = { has_ethic = ethic_fanatic_xenophile }
+					limit = { is_fanatic_xenophile = yes }
 					set_global_flag = nice_gatzo_fe
 					country_event = { id = giga_fallen_empire_misc.1000 days = 1 }
 				}
 				if = { # Evil Meopa
-					limit = { has_ethic = ethic_fanatic_xenophobe }
+					limit = { is_fanatic_xenophobe = yes }
 					set_global_flag = evil_gatzo_fe
 					country_event = { id = giga_fallen_empire_misc.1005 days = 1 }
 				}
 				if = { # Pouchkinn
-					limit = { has_ethic = ethic_fanatic_materialist }
+					limit = { is_fanatic_materialist = yes }
 					set_global_flag = pouchkinn_gatzo_fe
 					country_event = { id = giga_fallen_empire_misc.1020 days = 1 }
 				}
@@ -402,12 +402,22 @@ country_event = {
 			limit = { is_country_type = fallen_empire }
 
 			# Ethic-specific megas
-			switch = {
-				trigger = has_ethic
-				ethic_fanatic_spiritualist = { giga_fe_spiritualist_megas = yes }
-				ethic_fanatic_xenophile = { giga_fe_xenophile_megas = yes }
-				ethic_fanatic_xenophobe = { giga_fe_xenophobe_megas = yes }
-				ethic_fanatic_materialist = { giga_fe_materialist_megas = yes }
+			# is_fanatic_* also matches the absolute ethics FEs get with Force of Will
+			if = {
+				limit = { is_fanatic_spiritualist = yes }
+				giga_fe_spiritualist_megas = yes
+			}
+			else_if = {
+				limit = { is_fanatic_xenophile = yes }
+				giga_fe_xenophile_megas = yes
+			}
+			else_if = {
+				limit = { is_fanatic_xenophobe = yes }
+				giga_fe_xenophobe_megas = yes
+			}
+			else_if = {
+				limit = { is_fanatic_materialist = yes }
+				giga_fe_materialist_megas = yes
 			}
 
 			# Generic megas: 1 in 4 chance each by default (25%)
@@ -780,7 +790,7 @@ country_event = {
 	
 	trigger = {
 		is_country_type = fallen_empire
-		has_ethic = ethic_fanatic_xenophile
+		is_fanatic_xenophile = yes
 	}
 	
 	immediate = {
@@ -822,7 +832,7 @@ country_event = {
 	
 	trigger = {
 		is_country_type = fallen_empire
-		has_ethic = ethic_fanatic_xenophile
+		is_fanatic_xenophile = yes
 		NOT = { has_country_flag = giga_meopa_fe }
 	}
 	
@@ -965,7 +975,7 @@ country_event = {
 	
 	trigger = {
 		is_country_type = fallen_empire
-		has_ethic = ethic_fanatic_xenophile
+		is_fanatic_xenophile = yes
 	}
 	
 	immediate = {
@@ -1010,7 +1020,7 @@ country_event = {
 	
 	trigger = {
 		is_country_type = fallen_empire
-		has_ethic = ethic_fanatic_xenophobe
+		is_fanatic_xenophobe = yes
 	}
 	
 	immediate = {
@@ -1074,7 +1084,7 @@ country_event = {
 	
 	trigger = {
 		is_country_type = fallen_empire
-		has_ethic = ethic_fanatic_xenophobe
+		is_fanatic_xenophobe = yes
 	}
 	
 	immediate = {
@@ -1108,7 +1118,7 @@ country_event = {
 	
 	trigger = {
 		is_country_type = fallen_empire
-		has_ethic = ethic_fanatic_materialist
+		is_fanatic_materialist = yes
 	}
 	
 	immediate = {
@@ -1261,7 +1271,7 @@ country_event = {
 	trigger = {
 		NOT = { has_country_flag = scion_master }
 		is_country_type = fallen_empire
-		has_ethic = ethic_fanatic_materialist
+		is_fanatic_materialist = yes
 	}
 	
 	immediate = {
@@ -1303,7 +1313,7 @@ country_event = {
 	trigger = {
 		NOT = { has_country_flag = scion_master }
 		is_country_type = fallen_empire
-		has_ethic = ethic_fanatic_materialist
+		is_fanatic_materialist = yes
 	}
 	
 	immediate = {
@@ -1443,7 +1453,7 @@ country_event = {
 	trigger = {
 		NOT = { has_country_flag = scion_master }
 		is_country_type = fallen_empire
-		has_ethic = ethic_fanatic_materialist
+		is_fanatic_materialist = yes
 	}
 	
 	immediate = {
@@ -1471,7 +1481,7 @@ country_event = {
 	trigger = {
 		NOT = { has_country_flag = scion_master }
 		is_country_type = fallen_empire
-		has_ethic = ethic_fanatic_materialist
+		is_fanatic_materialist = yes
 	}
 	
 	immediate = {
@@ -1888,7 +1898,7 @@ country_event = {
 		}
 
 		if = {
-			limit = { has_ethic = ethic_fanatic_spiritualist }
+			limit = { is_fanatic_spiritualist = yes }
 
 			# Activate war planets (holy world)
 			random = {
@@ -2254,6 +2264,10 @@ country_event = {
 		save_global_event_target_as = giga_meopa_fe
 		set_country_flag = giga_meopa_fe
 		set_country_flag = giga_nice_meopa_fe
+		if = {
+			limit = { NOT = { has_technology = tech_katzen_atomic_munitions } }
+			give_technology = { tech = tech_katzen_atomic_munitions message = no }
+		}
 		change_country_flag = {
 			icon={
 				category="domination"
@@ -2849,6 +2863,10 @@ country_event = {
 		save_global_event_target_as = giga_meopa_fe
 		set_country_flag = giga_meopa_fe
 		set_country_flag = giga_evil_meopa_fe
+		if = {
+			limit = { NOT = { has_technology = tech_katzen_atomic_munitions } }
+			give_technology = { tech = tech_katzen_atomic_munitions message = no }
+		}
 		change_country_flag = {
 			icon={
 				category="spherical"
@@ -2970,10 +2988,6 @@ country_event = {
 				save_global_event_target_as = fe_meopa_leader
 				set_leader_flag = revived_meopa
 			}
-		}
-		if = {
-			limit = { NOT = { has_technology = tech_katzen_atomic_munitions } }
-			give_technology = { tech = tech_katzen_atomic_munitions }
 		}
 		set_policy = { #Meow
 			policy = orbital_bombardment
@@ -3165,15 +3179,18 @@ country_event = {
 			limit = {
 				NOT = { solar_system = { has_star_flag = giga_system_gatzo } }
 			}
-			remove_all_districts = yes
-			remove_all_buildings = yes
-			destroy_colony = yes
 			remove_carrier_flag = fallen_empire_world
 			change_pc = pc_katzenland #Meopa engages in a minor amount of trolling
+			remove_all_districts = yes
+			remove_all_buildings = yes
+			clear_blockers = yes
+			clear_deposits = yes
+			destroy_colony = yes
 			add_modifier = {
 				modifier = "irradiated_desert_planet"
 				days = -1
 			}
+			create_katzenland_deposits_new = yes
 			if = {
 				limit = { has_global_flag = guillis_planet_modifiers_active }
 				set_planet_flag = gigas_fe_modifier_cleanup
@@ -3274,15 +3291,16 @@ country_event = {
 				limit = { NOT = { any_system_planet = { is_planet_class = pc_katzenland } } }
 				random_system_planet = {
 					limit = {
-						OR = {
-							giga_is_barren_cn = yes
-						}
+						giga_is_barren_cn = yes
 					}
+					change_pc = pc_katzenland
 					add_modifier = {
 						modifier = "irradiated_desert_planet"
 						days = -1
 					}
-					change_pc = pc_katzenland
+					clear_blockers = yes
+					clear_deposits = yes
+					create_katzenland_deposits_new = yes
 				}
 			}
 		}
@@ -3412,6 +3430,10 @@ country_event = {
 		save_global_event_target_as = giga_meopa_fe
 		set_country_flag = giga_meopa_fe
 		set_country_flag = giga_pouchkinn_meopa_fe
+		if = {
+			limit = { NOT = { has_technology = tech_katzen_atomic_munitions } }
+			give_technology = { tech = tech_katzen_atomic_munitions message = no }
+		}
 		set_country_flag = awakening_not_allowed
 		change_country_flag = {
 			icon={
@@ -3664,10 +3686,7 @@ country_event = {
 		}
 		event_target:nienet = {
 			set_name = "Nienet Archives"
-			change_pc = pc_giga_planetary_computer
-			add_modifier = { modifier = giga_planetary_computer days = -1 }
-			set_planet_flag = giga_planetary_computer
-			clear_blockers = yes
+			giga_planetary_computer = yes
 			set_carrier_flag = fallen_empire_world
 			prevent_anomaly = yes
 			set_owner = event_target:giga_meopa_fe
@@ -3720,10 +3739,7 @@ country_event = {
 		event_target:potradus = {
 			set_name = "Potradus Archives"
 			remove_modifier = megastructure_terraforming_candidate
-			change_pc = pc_giga_planetary_computer
-			add_modifier = { modifier = giga_planetary_computer days = -1 }
-			set_planet_flag = giga_planetary_computer
-			clear_blockers = yes
+			giga_planetary_computer = yes
 			set_carrier_flag = fallen_empire_world
 			prevent_anomaly = yes
 			set_owner = event_target:giga_meopa_fe
@@ -3775,10 +3791,7 @@ country_event = {
 		}
 		event_target:forcinia = {
 			set_name = "Forcinia Archives"
-			change_pc = pc_giga_planetary_computer
-			add_modifier = { modifier = giga_planetary_computer days = -1 }
-			set_planet_flag = giga_planetary_computer
-			clear_blockers = yes
+			giga_planetary_computer = yes
 			set_carrier_flag = fallen_empire_world
 			prevent_anomaly = yes
 			set_owner = event_target:giga_meopa_fe
